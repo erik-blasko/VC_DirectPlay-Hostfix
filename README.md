@@ -1,11 +1,15 @@
 # Vietcong DirectPlay host-fix
 
 A drop-in `dpnet.dll` that fixes **multiplayer hosting in Vietcong (1.60)** on
-modern Windows (10/11), where creating a server fails with:
+those Windows 10/11 systems where creating a server fails with:
 
 ```
 GNET_GAM_CreateEx() failed   (host creation aborts / never starts)
 ```
+
+Not every PC is affected. It depends on how Windows sets up DirectPlay's
+network sockets (see below). **If you can already host a LAN or Internet game,
+you don't need this.**
 
 Unlike a full DirectPlay reimplementation, this shim keeps using Windows' own
 DirectPlay — so **only the person hosting needs to install it**, and ordinary
@@ -17,7 +21,7 @@ the override is a per-user COM registration you can undo at any time.
 Vietcong hosts a game through DirectPlay8. When the host is created, the game
 joins its own session by **discovering itself** over the local network. That
 discovery relies on the Windows helper `dpnsvr.exe` and on the host socket
-binding the configured port. On recent Windows builds the host port is bound
+binding the configured port. On some Windows 10/11 systems the host port is bound
 only on an **IPv6 link-local address**, the IPv4 sockets get ephemeral ports,
 and `dpnsvr` is IPv6-only — so the loopback self-discovery never answers, the
 host self-join times out, and server creation fails. There is no in-game or
