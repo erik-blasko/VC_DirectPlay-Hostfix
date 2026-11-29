@@ -1,7 +1,8 @@
 # Vietcong DirectPlay host-fix
 
-A drop-in `dpnet.dll` that fixes **multiplayer hosting in Vietcong (1.60)** on
-those Windows 10/11 systems where creating a server fails with:
+A drop-in `dpnet.dll` that fixes **multiplayer hosting** in the game
+**Vietcong** (2003, Pterodon/Illusion Softworks) on those Windows 10/11 systems
+where creating a server fails with:
 
 ```
 GNET_GAM_CreateEx() failed   (host creation aborts / never starts)
