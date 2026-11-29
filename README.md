@@ -80,7 +80,8 @@ To revert, run **`uninstall.bat`**.
 
 ## Building from source
 
-Requires Visual Studio 2019/2022 with the C++ desktop workload.
+Requires Visual Studio 2022 or 2026 (or the matching Build Tools) with the C++
+desktop workload. The project uses whichever toolset that installation provides.
 
 ```
 MSBuild dpnet.sln /p:Configuration=Release /p:Platform=x86
