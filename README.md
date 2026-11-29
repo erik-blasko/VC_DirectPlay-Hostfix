@@ -68,7 +68,9 @@ these to the machine hosting the game instead:
 
 ## Install
 
-1. Download / extract this folder somewhere.
+1. Download the latest `VC_DirectPlay-Hostfix-<version>.zip` from the
+   [Releases](https://github.com/erik-blasko/VC_DirectPlay-Hostfix/releases/latest)
+   page and extract it anywhere (not into the game folder).
 2. Double-click **`install.bat`**.
 
 That's it — no admin rights needed, and **only the host installs it**. Host a
