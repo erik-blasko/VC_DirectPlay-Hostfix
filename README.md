@@ -44,6 +44,10 @@ All of the game's functions and globals are located by byte-signature, so the
 same binary works against both the retail `vietcong.exe` and the editor
 (`dev_editor.exe`).
 
+Tested with Vietcong **1.60**. Other versions are untested: if their network
+code differs, the fix most likely just stays inactive (`DPSHIM_LOG` shows
+whether it hooked in).
+
 ## Also: your server shows up in the internet list
 
 A Vietcong server tells the GameSpy master which port to probe it on
